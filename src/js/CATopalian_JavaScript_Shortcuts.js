@@ -14,21 +14,23 @@ function ce(whichType)
 
 function ba(whichElement)
 {
-    let result = document.body.append(whichElement);
-    return result;
+    document.body.append(whichElement);
 }
 
 function ha(whichElement)
 {
-    let result = document.head.append(whichElement);
-    return result;
+    document.head.append(whichElement);
 }
 
+/*
 function cl(whichMessage)
 {
     let result = console.log(whichMessage);
     return result;
 }
+*/
+
+let cl = console.log.bind(console);
 
 function ct(whichText)
 {
